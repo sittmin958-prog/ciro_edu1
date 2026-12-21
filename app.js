@@ -2,7 +2,7 @@
 // 1. SUPABASE CONFIGURATION (ဒီ ၂ ကြောင်းပဲ ပြင်ပါ)
 // =====================================================
 const SUPABASE_URL = "https://zdvacujccwddtbjxsipe.supabase.co";
-const SUPABASE_ANON_KEY = "PASTE_YOUR_ANON_PUBLIC_KEY_HERE";
+const SUPABASE_ANON_KEY = "sb_publishable_VNmHpiXVgOjS0Q-_lr5T7w_zNedPI5U";
 
 // Fixed Admin Account
 const ADMIN_EMAIL = "xixi510191@gmail.com";
