@@ -8,7 +8,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <!-- Header -->
   <header class="navbar">
     <div class="brand">
       <span class="logo-dot"></span>
@@ -48,7 +47,6 @@
       </div>
 
       <div class="grid-2">
-        <!-- Password Generator -->
         <div class="card">
           <h3>🔑 Generate Student Password</h3>
           <form id="createStudentForm">
@@ -70,7 +68,6 @@
           </div>
         </div>
 
-        <!-- Registered Students -->
         <div class="card">
           <h3>👩‍🎓 Student Accounts</h3>
           <div class="table-wrap">
@@ -89,7 +86,6 @@
         </div>
       </div>
 
-      <!-- Watch Student Results -->
       <div class="card mt-20">
         <h3>📊 Student Exercise Results</h3>
         <div class="table-wrap">
@@ -116,14 +112,12 @@
         <p>Select a book and chapter to read explanations, explore Q&A, and complete exercises.</p>
       </div>
 
-      <!-- Books & Chapters Selector -->
       <div class="grid-sidebar">
         <aside class="card sidebar">
           <h3>📚 Books & Chapters</h3>
           <div id="bookList"></div>
         </aside>
 
-        <!-- Chapter Content Area -->
         <div class="card content-area" id="chapterViewer">
           <div class="empty-state">
             <h3>Select a chapter on the left to start learning! ✨</h3>
@@ -133,7 +127,6 @@
     </section>
   </main>
 
-  <!-- Supabase JS CDN -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="data/books.js"></script>
   <script src="app.js"></script>
