@@ -1,51 +1,33 @@
 /**
- * Trust Car Sale Center — အရောင်းအဝယ်ဆိုင်ရာ အသိပညာများ မျှဝေခြင်း
- * Converted from index (1).html to a standalone .js file.
+ * ACCA Level 2 – Irrecoverable Debts & Allowance (မြန်မာဘာသာ အသေးစိတ်)
+ * Converted from gemini-code-1797841164918.html to a standalone .js file.
  *
  * Usage in any HTML page:
- *   <script src="trust_car_sale_center_registration.js"></script>
+ *   <script src="acca_level_2_irrecoverable_debts.js"></script>
  */
 (function () {
-  function initTrustCarSaleCenter() {
+  function initAccaIrrecoverableDebts() {
     // 1. Set Document Title
-    document.title = 'Trust Car Sale Center — အရောင်းအဝယ်ဆိုင်ရာ အသိပညာများ မျှဝေခြင်း';
+    document.title = 'ACCA Level 2 – Irrecoverable Debts & Allowance (မြန်မာဘာသာ အသေးစိတ်)';
 
-    // 2. Inject Google Fonts (Noto Sans Myanmar & Plus Jakarta Sans)
-    const preconnect1 = document.createElement('link');
-    preconnect1.rel = 'preconnect';
-    preconnect1.href = 'https://fonts.googleapis.com';
-    document.head.appendChild(preconnect1);
-
-    const preconnect2 = document.createElement('link');
-    preconnect2.rel = 'preconnect';
-    preconnect2.href = 'https://fonts.gstatic.com';
-    preconnect2.crossOrigin = 'anonymous';
-    document.head.appendChild(preconnect2);
-
-    const fontLink = document.createElement('link');
-    fontLink.rel = 'stylesheet';
-    fontLink.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap';
-    document.head.appendChild(fontLink);
-
-    // 3. Inject CSS Styles
+    // 2. Inject CSS Styles
     const styleEl = document.createElement('style');
     styleEl.textContent = `:root {
-      --navy-950: #071329;
-      --navy-900: #0B1E40;
-      --blue-800: #13387A;
-      --blue-700: #1B4DA6;
-      --blue-600: #2260CC;
-      --blue-100: #E6F0FF;
-      --blue-50: #F4F8FF;
-      --gold-500: #F59E0B;
-      --gold-400: #FBBF24;
-      --slate-900: #0F172A;
-      --slate-700: #334155;
-      --slate-500: #64748B;
-      --slate-200: #E2E8F0;
-      --white: #FFFFFF;
-      --success: #059669;
-      --danger: #DC2626;
+      --bg-body: #f8f7f4;
+      --bg-card: #ffffff;
+      --bg-soft-green: #eef5f0;
+      --bg-soft-blue: #edf3f9;
+      --bg-soft-peach: #fdf2eb;
+      --bg-soft-lavender: #f3eff8;
+      --border-soft: #e2e0da;
+      --text-main: #2d3436;
+      --text-muted: #5f6769;
+      --accent-green: #4a7c59;
+      --accent-blue: #4a6fa5;
+      --accent-lavender: #6b5b95;
+      --accent-peach: #c07a52;
+      --radius: 14px;
+      --shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
     }
 
     * {
@@ -55,864 +37,534 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', 'Noto Sans Myanmar', sans-serif;
-      background-color: var(--blue-50);
-      color: var(--slate-900);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
+      font-family: "Segoe UI", "Pyidaungsu", "Myanmar Text", "Noto Sans Myanmar", sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.75;
+      padding: 20px;
     }
 
-    /* Top Navbar */
-    .navbar {
-      background: var(--navy-950);
-      color: var(--white);
-      padding: 14px 20px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .nav-container {
-      max-width: 1060px;
+    .container {
+      max-width: 1020px;
       margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
+    header {
+      background: linear-gradient(135deg, #f3eff8 0%, #eef5f0 100%);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 36px 28px;
+      text-align: center;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
     }
 
-    .logo-badge {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background: var(--white);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
-      flex-shrink: 0;
+    header h1 {
+      font-size: 1.95rem;
+      color: var(--accent-lavender);
+      margin-bottom: 8px;
     }
 
-    .brand-text h1 {
-      font-size: 1.15rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      color: var(--white);
-      line-height: 1.2;
-    }
-
-    .brand-text span {
-      font-size: 0.78rem;
-      color: #93C5FD;
-      display: block;
-    }
-
-    /* Hero Section */
-    .hero {
-      background: linear-gradient(135deg, var(--navy-950) 0%, var(--blue-800) 60%, var(--blue-600) 100%);
-      color: var(--white);
-      padding: 44px 20px 68px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      right: -80px;
-      top: -80px;
-      width: 340px;
-      height: 340px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(147, 197, 253, 0.18) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .hero-inner {
-      max-width: 1060px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.35fr 1fr;
-      gap: 28px;
-      align-items: center;
-    }
-
-    .pill-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(245, 158, 11, 0.18);
-      border: 1px solid rgba(251, 191, 36, 0.45);
-      color: var(--gold-400);
-      padding: 5px 14px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
-
-    .hero h2 {
-      font-size: 1.85rem;
-      font-weight: 700;
-      line-height: 1.45;
-      margin-bottom: 14px;
-    }
-
-    .hero p {
-      color: #DBEAFE;
-      font-size: 0.96rem;
-      margin-bottom: 22px;
-    }
-
-    .highlights-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-    }
-
-    .highlight-box {
-      background: rgba(255, 255, 255, 0.09);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 10px;
-      padding: 12px;
-    }
-
-    .highlight-box .label {
-      font-size: 0.75rem;
-      color: #93C5FD;
-      display: block;
-      margin-bottom: 2px;
-    }
-
-    .highlight-box .val {
-      font-size: 0.9rem;
-      font-weight: 700;
-      color: var(--white);
-    }
-
-    .promo-card {
-      background: rgba(7, 19, 41, 0.65);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      backdrop-filter: blur(8px);
-      border-radius: 16px;
-      padding: 22px;
-    }
-
-    .promo-card h3 {
-      color: var(--gold-400);
-      font-size: 1.1rem;
-      margin-bottom: 10px;
-    }
-
-    .promo-list {
-      list-style: none;
-      font-size: 0.88rem;
-      color: #E2E8F0;
-    }
-
-    .promo-list li {
-      padding: 7px 0;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-    }
-
-    .promo-list li:last-child {
-      border-bottom: none;
-    }
-
-    .promo-list .check {
-      color: var(--gold-400);
-      font-weight: 800;
-    }
-
-    /* Main Form Container */
-    .main-wrapper {
-      max-width: 820px;
-      margin: -38px auto 48px;
-      padding: 0 16px;
-      position: relative;
-      z-index: 10;
-    }
-
-    .form-card {
-      background: var(--white);
-      border-radius: 18px;
-      box-shadow: 0 14px 36px rgba(11, 30, 64, 0.1);
-      border: 1px solid var(--slate-200);
-      overflow: hidden;
-    }
-
-    .form-header {
-      background: var(--blue-100);
-      padding: 20px 28px;
-      border-bottom: 1px solid #BFDBFE;
-    }
-
-    .form-header h3 {
-      color: var(--navy-900);
-      font-size: 1.2rem;
-      font-weight: 700;
-    }
-
-    .form-header p {
-      color: var(--slate-700);
-      font-size: 0.88rem;
-      margin-top: 2px;
-    }
-
-    form {
-      padding: 28px;
-    }
-
-    .section-block {
-      margin-bottom: 28px;
-      padding-bottom: 24px;
-      border-bottom: 1px dashed var(--slate-200);
-    }
-
-    .section-block:last-of-type {
-      border-bottom: none;
-      margin-bottom: 16px;
-      padding-bottom: 0;
-    }
-
-    .section-title {
-      display: flex;
-      align-items: center;
-      gap: 10px;
+    header p {
       font-size: 1.05rem;
-      font-weight: 700;
-      color: var(--blue-800);
+      color: var(--text-muted);
+    }
+
+    nav.toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    nav.toc a {
+      text-decoration: none;
+      background: #ffffff;
+      color: var(--accent-blue);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      border: 1px solid #d4e0ec;
+      transition: all 0.2s ease;
+    }
+
+    nav.toc a:hover {
+      background: var(--accent-blue);
+      color: #ffffff;
+    }
+
+    section.card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 28px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      color: var(--accent-green);
+      border-bottom: 2px solid var(--bg-soft-green);
+      padding-bottom: 8px;
       margin-bottom: 18px;
     }
 
-    .step-num {
-      width: 28px;
-      height: 28px;
+    h3 {
+      font-size: 1.12rem;
+      color: var(--accent-blue);
+      margin: 20px 0 10px;
+    }
+
+    h4 {
+      color: var(--accent-blue);
+      margin: 14px 0 6px;
+    }
+
+    .bilingual-box {
+      background: var(--bg-soft-green);
+      border-left: 4px solid var(--accent-green);
       border-radius: 8px;
-      background: var(--blue-700);
-      color: var(--white);
-      font-size: 0.85rem;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
+      padding: 14px 18px;
+      margin: 12px 0;
+    }
+
+    .en-text {
+      font-weight: 600;
+      color: #243b2e;
+      margin-bottom: 4px;
+    }
+
+    .my-text {
+      color: #374151;
+    }
+
+    .explain-box {
+      background: var(--bg-soft-peach);
+      border-left: 4px solid var(--accent-peach);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 12px 0;
+    }
+
+    .explain-box strong {
+      color: var(--accent-peach);
+    }
+
+    .tip-box {
+      background: var(--bg-soft-lavender);
+      border-left: 4px solid var(--accent-lavender);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 14px 0;
+    }
+
+    .tip-box strong {
+      color: var(--accent-lavender);
     }
 
     .grid-2 {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 16px;
+      margin-top: 12px;
     }
 
-    .form-group {
-      margin-bottom: 18px;
+    .mini-card {
+      background: var(--bg-soft-blue);
+      border: 1px solid #dce6f0;
+      border-radius: 10px;
+      padding: 16px;
     }
 
-    label.field-label {
-      display: block;
-      font-weight: 600;
+    .table-wrap {
+      overflow-x: auto;
+      margin: 12px 0 18px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
       font-size: 0.92rem;
-      color: var(--slate-900);
-      margin-bottom: 6px;
     }
 
-    .req {
-      color: var(--danger);
-      margin-left: 3px;
+    th, td {
+      border: 1px solid var(--border-soft);
+      padding: 8px 12px;
+      text-align: left;
     }
 
-    input[type="text"],
-    input[type="number"],
-    input[type="tel"],
-    input[type="email"],
-    select,
-    textarea {
-      width: 100%;
-      padding: 11px 14px;
-      border: 1.5px solid var(--slate-200);
-      border-radius: 10px;
-      font-size: 0.94rem;
-      font-family: inherit;
-      color: var(--slate-900);
-      background: #FAFCFF;
-      transition: border-color 0.2s, box-shadow 0.2s;
+    th {
+      background: var(--bg-soft-blue);
+      color: var(--accent-blue);
+      font-weight: 600;
     }
 
-    input:focus,
-    select:focus,
-    textarea:focus {
-      outline: none;
-      border-color: var(--blue-600);
-      background: var(--white);
-      box-shadow: 0 0 0 3px rgba(34, 96, 204, 0.14);
-    }
-
-    .viber-helper {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 6px;
-      font-size: 0.84rem;
-      color: var(--blue-700);
-      cursor: pointer;
-      user-select: none;
-    }
-
-    .viber-helper input {
-      width: 16px;
-      height: 16px;
-      accent-color: var(--blue-700);
-      cursor: pointer;
-    }
-
-    .option-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-
-    .option-grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 10px;
-    }
-
-    .option-card {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 11px 14px;
-      border: 1.5px solid var(--slate-200);
-      border-radius: 10px;
-      cursor: pointer;
-      font-size: 0.9rem;
-      background: #FAFCFF;
-      transition: all 0.18s;
-    }
-
-    .option-card:hover {
-      border-color: var(--blue-600);
-      background: var(--blue-50);
-    }
-
-    .option-card input {
-      width: 17px;
-      height: 17px;
-      accent-color: var(--blue-700);
-      flex-shrink: 0;
-    }
-
-    .time-options {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-    }
-
-    .btn-submit {
-      width: 100%;
-      padding: 14px 20px;
-      background: linear-gradient(135deg, var(--blue-700), var(--navy-900));
-      color: var(--white);
-      border: none;
-      border-radius: 12px;
-      font-size: 1.02rem;
-      font-weight: 700;
-      font-family: inherit;
-      cursor: pointer;
-      box-shadow: 0 6px 18px rgba(27, 77, 166, 0.28);
-      transition: transform 0.15s, box-shadow 0.15s;
-    }
-
-    .btn-submit:hover {
-      transform: translateY(-1px);
-      box-shadow: 0 8px 22px rgba(27, 77, 166, 0.36);
-    }
-
-    .btn-submit:disabled {
-      opacity: 0.65;
-      cursor: not-allowed;
-      transform: none;
-    }
-
-    /* Success State */
-    .success-box {
-      display: none;
-      padding: 44px 28px;
+    th.dr-cr {
       text-align: center;
+      background: #e8f1eb;
+      color: var(--accent-green);
+      font-weight: 700;
     }
 
-    .success-icon {
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      background: #D1FAE5;
-      color: var(--success);
-      font-size: 2rem;
-      display: inline-flex;
+    td.num, th.num {
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    tr.total-row td {
+      font-weight: 700;
+      background: var(--bg-soft-green);
+    }
+
+    .practice-accordion {
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .practice-header {
+      background: var(--bg-soft-blue);
+      padding: 12px 18px;
+      font-weight: 700;
+      color: var(--accent-blue);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
       align-items: center;
-      justify-content: center;
-      margin-bottom: 14px;
-      font-weight: 800;
     }
 
-    .success-box h3 {
-      font-size: 1.35rem;
-      color: var(--navy-900);
+    .practice-header:hover {
+      background: #e1ebf5;
+    }
+
+    .practice-body {
+      padding: 16px 18px;
+      display: none;
+      background: #ffffff;
+    }
+
+    .practice-body.show {
+      display: block;
+    }
+
+    .quiz-item {
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 14px;
+      background: #fcfcfb;
+    }
+
+    .quiz-q {
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .quiz-q-my {
+      color: var(--text-muted);
+      font-size: 0.96rem;
       margin-bottom: 10px;
     }
 
-    .success-box p {
-      color: var(--slate-700);
-      font-size: 0.95rem;
-      max-width: 520px;
-      margin: 0 auto 24px;
-    }
-
-    .btn-secondary {
-      background: var(--blue-700);
-      color: var(--white);
-      border: none;
-      padding: 11px 22px;
-      border-radius: 9px;
-      font-weight: 600;
-      font-family: inherit;
+    .btn-toggle {
+      background: var(--bg-soft-lavender);
+      color: var(--accent-lavender);
+      border: 1px solid #d5cce3;
+      padding: 6px 14px;
+      border-radius: 8px;
       cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
     }
 
-    /* Footer */
+    .btn-toggle:hover {
+      background: #e6ddf2;
+    }
+
+    .answer-panel {
+      display: none;
+      margin-top: 12px;
+      padding: 12px 16px;
+      background: var(--bg-soft-green);
+      border-radius: 8px;
+      border-left: 3px solid var(--accent-green);
+    }
+
+    .answer-panel.show {
+      display: block;
+    }
+
     footer {
-      background: var(--navy-950);
-      color: #CBD5E1;
-      padding: 32px 20px;
-      font-size: 0.88rem;
-    }
-
-    .footer-inner {
-      max-width: 1060px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 24px;
-      flex-wrap: wrap;
-    }
-
-    .footer-inner h4 {
-      color: var(--white);
-      font-size: 1.05rem;
-      margin-bottom: 6px;
-    }
-
-    @media (max-width: 768px) {
-      .hero-inner {
-        grid-template-columns: 1fr;
-      }
-      .highlights-grid,
-      .grid-2,
-      .option-grid,
-      .option-grid-3 {
-        grid-template-columns: 1fr;
-      }
-      form {
-        padding: 20px;
-      }
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      padding: 20px 0 10px;
     }`;
     document.head.appendChild(styleEl);
 
-    // 4. Inject HTML Content
-    document.body.innerHTML = `<!-- Header -->
-  <header class="navbar">
-    <div class="nav-container">
-      <div class="brand">
-        <div class="logo-badge" aria-label="Trust Car Sale Center Logo">
-          <svg width="30" height="30" viewBox="0 0 100 100" fill="none">
-            <ellipse cx="50" cy="50" rx="43" ry="33" transform="rotate(-12 50 50)" stroke="#1B4DA6" stroke-width="7"/>
-            <path d="M26 32H64L57 40H34V49L26 55V32Z" fill="#1B4DA6"/>
-            <path d="M42 44H51V82L42 89V44Z" fill="#1B4DA6"/>
-            <path d="M55 44H74V34L81 28V52H63V76L55 82V44Z" fill="#1B4DA6"/>
-          </svg>
-        </div>
-        <div class="brand-text">
-          <h1>TRUST CAR SALE CENTER</h1>
-          <span>ဦးထွန်းမော် နှင့် သားများ • Since 1993</span>
-        </div>
-      </div>
-    </div>
-  </header>
+    // 3. Inject HTML Content
+    document.body.innerHTML = `<div class="container">
+    <header>
+      <h1>ACCA Level 2 – Irrecoverable Debts &amp; Allowance</h1>
+      <p>ကြွေးဆုံး၊ ကြွေးဆုံးလျာထားချက်၊ T-Account Logic နှင့် မေးခွန်းအဖြေအပြည့်အစုံ</p>
+      <nav class="toc">
+        <a href="#theory">1. Irrecoverable Debts &amp; Allowance</a>
+        <a href="#logic">2. Dr/Cr Logic &amp; စာမေးပွဲလှည့်ကွက်</a>
+        <a href="#examples">3. ဥပမာနှင့် မေးခွန်းများ (Ex 8, Q1–Q3)</a>
+        <a href="#quiz">4. Short Questions (15 ခု)</a>
+      </nav>
+    </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-inner">
-      <div>
-        <div class="pill-tag">FREE ONLINE ZOOM SHARING • အခမဲ့ အသိပညာမျှဝေခြင်း</div>
-        <h2>အရောင်းအဝယ်ဆိုင်ရာ အသိပညာများ မျှဝေခြင်း</h2>
-        <p>
-          ကားအရောင်းအဝယ်လောကကို စိတ်ဝင်စားသူများ၊ ကားအရောင်းပြခန်း (Showroom) လုပ်ငန်းခွင်ထဲ ဝင်ရောက်လိုသူများနှင့် ကားအရောင်းအဝယ်ဆိုင်ရာ ဗဟုသုတများကို စနစ်တကျ လေ့လာသိရှိလိုသူများအတွက် <strong>Trust Car Sale Center</strong> မှ ဦးစီးပြီး အပတ်စဉ် (၁) ရက် Zoom မှတစ်ဆင့် အခမဲ့ အသိပညာမျှဝေပေးသွားမည် ဖြစ်ပါသည်။
-        </p>
+    <!-- SECTION 1: THEORY -->
+    <section id="theory" class="card">
+      <h2>အပိုင်း (၁) – သင်ခန်းစာ ဘာသာပြန်နှင့် အသေးစိတ် ရှင်းလင်းချက်</h2>
 
-        <div class="highlights-grid">
-          <div class="highlight-box">
-            <span class="label">နေရာ / Platform</span>
-            <span class="val">Zoom Online</span>
-          </div>
-          <div class="highlight-box">
-            <span class="label">အချိန် (တစ်ပတ် ၁ ရက်)</span>
-            <span class="val">ည 7:00–8:00 / 8:00–9:00</span>
-          </div>
-          <div class="highlight-box">
-            <span class="label">တက်ရောက်ကြေး</span>
-            <span class="val">အခမဲ့ (Free)</span>
-          </div>
-        </div>
-      </div>
-
-      <aside class="promo-card">
-        <h3>Trust Car Sale Center ဝန်ဆောင်မှုများ</h3>
-        <ul class="promo-list">
-          <li><span class="check">✓</span> <span><strong>60% သွင်းပြီး</strong> ကားယူသွားနိုင်မည့် အထူးအခွင့်အရေး</span></li>
-          <li><span class="check">✓</span> <span>Pickup Car များ လာရောက်ရောင်းချလျှင် ဝယ်ယူပေးခြင်း</span></li>
-          <li><span class="check">✓</span> <span>Showroom မှာ ကားလာတင်ပြီး ရောင်းခိုင်းနိုင်ခြင်း</span></li>
-          <li><span class="check">✓</span> <span>စာရွက်စာတမ်း တိကျခိုင်မာစွာဖြင့် အရောင်းအဝယ်ပြုလုပ်ခြင်း</span></li>
+      <h3>1.1 What are Irrecoverable Debts? (ပြန်လည်ရရှိရန် မဖြစ်နိုင်သော ကြွေးမြီ / ကြွေးဆုံး)</h3>
+      <div class="bilingual-box">
+        <div class="my-text"><strong>ဘာသာပြန်:</strong> Irrecoverable debts (ယခင်အခေါ် Bad debts) ဆိုသည်မှာ ဖောက်သည် (Customer) များက ပြန်လည်ပေးဆပ်နိုင်ခြင်း မရှိတော့သည့် အကြွေး (Receivables) များဖြစ်ပြီး <strong>Irrecoverable Debt expense (ကြွေးဆုံးစရိတ်)</strong> အဖြစ် စာရင်းမှ ဖယ်ရှား (Written off) ပေးရသော အကြွေးများ ဖြစ်သည်။</div>
+        <ul style="margin-left: 20px; margin-top: 8px;">
+          <li>ဖောက်သည်သည် ငွေကြေးအခက်အခဲ ရင်ဆိုင်နေရခြင်း (Financial difficulties)</li>
+          <li>ဖောက်သည် ဒေဝါလီခံလိုက်ရခြင်း (Bankrupt)</li>
+          <li>ဖောက်သည်ဘက်က လိမ်လည်လိုသော ရည်ရွယ်ချက် ရှိခြင်း (Fraudulent intentions)</li>
         </ul>
-      </aside>
-    </div>
-  </section>
-
-  <!-- Registration Form Card -->
-  <main class="main-wrapper">
-    <div class="form-card">
-      <div class="form-header">
-        <h3>အရောင်းအဝယ်ဆိုင်ရာ အသိပညာများ မျှဝေခြင်း — စာရင်းပေးသွင်းလွှာ</h3>
-        <p>Zoom အစီအစဉ် တက်ရောက်လိုသူများအနေဖြင့် အောက်ပါအချက်အလက်များကို ပြည့်စုံစွာ ဖြည့်သွင်းပေးပါရန် မေတ္တာရပ်ခံအပ်ပါသည်။</p>
       </div>
 
-      <form id="registrationForm">
-        <!-- Section 1 -->
-        <div class="section-block">
-          <div class="section-title">
-            <span class="step-num">၁</span>
-            <span>ကိုယ်ရေးအချက်အလက် (Personal Information)</span>
+      <div class="explain-box">
+        <strong>အသေးစိတ် ရှင်းလင်းချက် &amp; Journal Entry:</strong>
+        <p><strong>Write off လုပ်တယ်</strong> ဆိုတာ အဲဒီဖောက်သည်ဆီက ပိုက်ဆံ ဘယ်တော့မှ ပြန်မရနိုင်တော့ဘူး လို့ သေချာသွားလို့ စာရင်းထဲကနေ အပြီးတိုင် ဖျက်ထုတ်လိုက်တာပါ (တန်ဖိုးကို 0 သတ်မှတ်လိုက်ခြင်း)။ အကြွေးတစ်စိတ်တစ်ပိုင်း ဆပ်နိုင်ရင် မဆပ်နိုင်ဘဲ ကျန်တဲ့အပိုင်းကိုပဲ Write off လုပ်ရပါမယ်။</p>
+        <ul style="margin-left: 20px; margin-top: 6px;">
+          <li><strong>Dr. Irrecoverable debt (Expense)</strong> → ကြွေးဆုံးစရိတ် တိုးလာမယ် (SPL မှာ Expense အဖြစ် ပြမယ်)</li>
+          <li><strong>Cr. Trade receivables (Asset)</strong> → ဖောက်သည်ဆီက ရရန်ရှိငွေ (ပိုင်ဆိုင်မှု) လျော့သွားမယ်</li>
+        </ul>
+      </div>
+
+      <h3>1.2 Allowance for Irrecoverable Debts (ကြွေးဆုံးလျာထားချက်)</h3>
+      <div class="bilingual-box">
+        <div class="my-text"><strong>ဘာသာပြန်:</strong> ပြန်လည်ရရှိမည်ဟု မသေချာသော ရရန်ရှိငွေ (Receivables) များ၏ ခန့်မှန်းတန်ဖိုး ဖြစ်သည်။ SOFP တွင် လုပ်ငန်းအမှန်တကယ် ပြန်ရမည်ဟု မျှော်လင့်ထားသော ပမာဏ (<strong>Net trade receivables</strong>) ကိုသာ ပြသနိုင်ရန် ဤလျာထားချက်ကို Trade receivables လက်ကျန်မှ နုတ်ပေးရသည်။</div>
+      </div>
+
+      <div class="grid-2">
+        <div class="mini-card">
+          <h4>Irrecoverable Debt (ကြွေးဆုံး)</h4>
+          <p class="my-text">ဖောက်သည် ဒေဝါလီခံသွားပြီ / ပျောက်သွားပြီ → ပြန်မရဖို့ <strong>သေချာပြီ</strong> → စာရင်းထဲက အပြီးတိုင် ဖျက်ထုတ် (Write off) လိုက်တယ်။</p>
+        </div>
+        <div class="mini-card">
+          <h4>Allowance for Receivables (လျာထားချက်)</h4>
+          <p class="my-text">ရက်လွန်နေပြီ / အခက်အခဲရှိနေတယ် → ရမလား မရဘူးလား <strong>မသေချာသေးဘူး</strong> → စာရင်းထဲက မဖျက်သေးဘဲ ကြိုတင်ကာကွယ်တဲ့အနေနဲ့ ခန့်မှန်းလျာထားငွေ သတ်မှတ်ထားတာ ဖြစ်ပါတယ်။</p>
+        </div>
+      </div>
+
+      <h3>1.3 Accounting for Allowance (တိုး/လျော့ စာရင်းသွင်းနည်း)</h3>
+      <div class="tip-box">
+        <strong>နှစ်ကုန်တိုင်း Allowance အသစ်ကို ပြန်တွက်ရပါမယ် (ကွာခြားချက် Movement ကိုပဲ စာရင်းသွင်းပါ):</strong>
+        <ul style="margin-left: 20px; margin-top: 6px;">
+          <li><strong>Allowance တိုးလာရင် (Closing &gt; Opening):</strong> Dr. Irrecoverable Debts (Expense) / Cr. Allowance for Receivables</li>
+          <li><strong>Allowance လျော့သွားရင် (Closing &lt; Opening):</strong> Dr. Allowance for Receivables / Cr. Irrecoverable Debts (Expense လျော့သွားမယ်)</li>
+          <li><strong>Aged Receivables Analysis:</strong> ဖောက်သည်အကြွေးတွေကို သက်တမ်းအလိုက် (0–30 ရက်၊ 31–60 ရက်၊ 60+ ရက်) ခွဲပြတဲ့ ဇယားဖြစ်ပြီး Credit control ထိရောက်ဖို့ သုံးပါတယ်။</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECTION 2: LOGIC & EXAM TRICKS -->
+    <section id="logic" class="card">
+      <h2>T-Account Dr/Cr Logic နှင့် စာမေးပွဲလှည့်ကွက်များ</h2>
+
+      <div class="grid-2">
+        <div class="mini-card">
+          <h4>1. Trade Receivables (Asset)</h4>
+          <p class="my-text">Dr ဘက်က တိုးပြီး (Balance b/d, Credit sales) Cr ဘက်က လျော့ပါတယ် (Cash received, Irrecoverable debts written off)။</p>
+        </div>
+        <div class="mini-card">
+          <h4>2. Allowance for Receivables (Contra-Asset)</h4>
+          <p class="my-text">Asset ကို လျှော့ချပေးတဲ့ ပြောင်းပြန်အကောင့်ဖြစ်လို့ Cr ဘက်မှာ အမြဲနေပါတယ်။ တိုးလာရင် Cr၊ လျော့သွားရင် Dr။</p>
+        </div>
+      </div>
+
+      <div class="explain-box">
+        <strong>Percentage Allowance တွက်နည်း အဆင့် (၂) ဆင့်:</strong>
+        <ol style="margin-left: 20px; margin-top: 6px;">
+          <li><strong>ပထမအဆင့်:</strong> Closing Receivables ထဲကနေ တကယ်ဆုံးရှုံးသွားတဲ့ Irrecoverable debts (Write off) ကို အရင်ဆုံး နုတ်ပစ်ပါ။ (Write off လုပ်ပြီးသားအကြွေးကို ထပ်ပြီး % တွက်လို့ မရပါ။)</li>
+          <li><strong>ဒုတိယအဆင့်:</strong> အဲဒီကျန်တဲ့ အသားတင် Closing Receivables အပေါ်မှာမှ % (ဥပမာ 5%) မြှောက်ပြီး Closing Allowance အသစ်ကို ရှာပါ။</li>
+        </ol>
+      </div>
+
+      <div class="tip-box">
+        <strong>Decrease in Allowance ဥပမာ:</strong>
+        Opening Allowance = $500 | Closing Allowance = $350 → လျော့ကျငွေ <strong>$150</strong> (Dr. Allowance $150 / Cr. Irrecoverable debts expense $150)။ တခြား Write off $400 ရှိရင် SPL မှာ ပြရမယ့် Irrecoverable debt expense က <strong>$400 − $150 = $250</strong> ပဲ ရှိပါတော့မယ်။
+      </div>
+    </section>
+
+    <!-- SECTION 3: WORKED EXAMPLES -->
+    <section id="examples" class="card">
+      <h2>အပိုင်း (၂) – ဥပမာနှင့် မေးခွန်းများ (အဖြေအပြည့်အစုံ)</h2>
+
+      <!-- Example 8 -->
+      <div class="practice-accordion">
+        <div class="practice-header" onclick="toggleAccordion(this)">
+          <span>Example 8 – Sakura &amp; Bakura (Write-off Journal Entries)</span><span>▼ ကြည့်ရန်</span>
+        </div>
+        <div class="practice-body">
+          <p class="my-text"><strong>1. Sakura (ဒေဝါလီခံသွားသဖြင့် အားလုံး Write off):</strong></p>
+          <p class="my-text">Dr. Irrecoverable debt (expense) <strong>$7,845.36</strong> / Cr. Trade receivables (asset) <strong>$7,845.36</strong></p>
+          <p class="my-text" style="margin-top: 10px;"><strong>2. Bakura ($780 ပေးရန်ရှိရာ $1 လျှင် $0.20 သာ ဆပ်နိုင်):</strong></p>
+          <p class="my-text">Cash received = $780 × 0.20 = <strong>$156</strong> | Write off = $780 − $156 = <strong>$624</strong></p>
+          <p class="my-text">Dr. Irrecoverable debt (expense) <strong>$624</strong> / Cr. Trade receivables (asset) <strong>$624</strong></p>
+        </div>
+      </div>
+
+      <!-- Question 1 -->
+      <div class="practice-accordion">
+        <div class="practice-header" onclick="toggleAccordion(this)">
+          <span>Question (1) – Total Receivables &amp; Irrecoverable Debts Account</span><span>▼ ကြည့်ရန်</span>
+        </div>
+        <div class="practice-body">
+          <p class="my-text">Opening = $8,600 | Credit sales = $44,000 | Receipts = $49,000 | Write-off = $180 + $420 = $600 (Sales tax % ပေးမထားသဖြင့် စုစုပေါင်း $600 ကို တိုက်ရိုက် Write off လုပ်သည်)</p>
+          <h4>Total Receivables Account</h4>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th colspan="2" class="dr-cr">Dr ($)</th><th colspan="2" class="dr-cr">Cr ($)</th></tr></thead>
+              <tbody>
+                <tr><td>Balance b/d (1.10.X7)</td><td class="num">8,600</td><td>Cash received</td><td class="num">49,000</td></tr>
+                <tr><td>Credit sales</td><td class="num">44,000</td><td>Irrecoverable debts (180+420)</td><td class="num">600</td></tr>
+                <tr><td></td><td class="num"></td><td><strong>Balance c/d</strong></td><td class="num"><strong>3,000</strong></td></tr>
+                <tr class="total-row"><td>Total</td><td class="num">52,600</td><td>Total</td><td class="num">52,600</td></tr>
+                <tr><td>Balance b/d (1.10.X8)</td><td class="num">3,000</td><td></td><td></td></tr>
+              </tbody>
+            </table>
           </div>
-
-          <div class="grid-2">
-            <div class="form-group">
-              <label class="field-label" for="fullName">အမည် (Full Name)<span class="req">*</span></label>
-              <input type="text" id="fullName" name="name" placeholder="ဥပမာ - မောင်ကျော်ကျော်" required />
-            </div>
-
-            <div class="form-group">
-              <label class="field-label" for="age">အသက် (Age)<span class="req">*</span></label>
-              <input type="number" id="age" name="age" min="15" max="80" placeholder="ဥပမာ - 24" required />
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label class="field-label" for="address">နေရပ်လိပ်စာ (Address / မြို့နယ်)<span class="req">*</span></label>
-            <input type="text" id="address" name="address" placeholder="ဥပမာ - ချမ်းမြသာစည်မြို့နယ်၊ မန္တလေးမြို့" required />
-          </div>
-
-          <div class="grid-2">
-            <div class="form-group">
-              <label class="field-label" for="phone">ဖုန်းနံပါတ် (Phone Number)<span class="req">*</span></label>
-              <input type="tel" id="phone" name="phone" placeholder="09 xxxxxxxxx" required />
-            </div>
-
-            <div class="form-group">
-              <label class="field-label" for="viber">Viber နံပါတ် (Viber No.)<span class="req">*</span></label>
-              <input type="tel" id="viber" name="viber" placeholder="09 xxxxxxxxx" required />
-              <label class="viber-helper">
-                <input type="checkbox" id="sameAsPhone" />
-                <span>ဖုန်းနံပါတ်နှင့် Viber နံပါတ် အတူတူဖြစ်ပါသည်</span>
-              </label>
-            </div>
+          <h4>Irrecoverable Debts Account</h4>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th colspan="2" class="dr-cr">Dr ($)</th><th colspan="2" class="dr-cr">Cr ($)</th></tr></thead>
+              <tbody>
+                <tr><td>Total receivables</td><td class="num">180</td><td>SPL</td><td class="num">600</td></tr>
+                <tr><td>Total receivables</td><td class="num">420</td><td></td><td class="num"></td></tr>
+                <tr class="total-row"><td>Total</td><td class="num">600</td><td>Total</td><td class="num">600</td></tr>
+              </tbody>
+            </table>
           </div>
         </div>
+      </div>
 
-        <!-- Section 2 -->
-        <div class="section-block">
-          <div class="section-title">
-            <span class="step-num">၂</span>
-            <span>ကားလောကနှင့် အလုပ်အကိုင် စိတ်ဝင်စားမှု</span>
+      <!-- Question 2 -->
+      <div class="practice-accordion">
+        <div class="practice-header" onclick="toggleAccordion(this)">
+          <span>Question (2) – John Stamp (Full T-Accounts &amp; SOFP Extract)</span><span>▼ ကြည့်ရန်</span>
+        </div>
+        <div class="practice-body">
+          <p class="my-text">Opening Allowance = $3,400 | Closing Allowance = $5,000 → Increase = <strong>$1,600</strong></p>
+          <h4>Trade Receivables Control Account</h4>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th colspan="2" class="dr-cr">Dr ($)</th><th colspan="2" class="dr-cr">Cr ($)</th></tr></thead>
+              <tbody>
+                <tr><td>Balance b/d (1.1.X6)</td><td class="num">68,000</td><td>Cash collected</td><td class="num">340,000</td></tr>
+                <tr><td>Credit sales</td><td class="num">354,000</td><td>Irrecoverable debts</td><td class="num">2,000</td></tr>
+                <tr><td></td><td class="num"></td><td><strong>Balance c/d</strong></td><td class="num"><strong>80,000</strong></td></tr>
+                <tr class="total-row"><td>Total</td><td class="num">422,000</td><td>Total</td><td class="num">422,000</td></tr>
+              </tbody>
+            </table>
           </div>
-
-          <div class="form-group">
-            <label class="field-label">ကားတွေကို စိတ်ဝင်စားပါသလား?<span class="req">*</span></label>
-            <div class="option-grid">
-              <label class="option-card">
-                <input type="radio" name="car_interest" value="အလွန်စိတ်ဝင်စားပါသည်" required />
-                <span>အလွန်စိတ်ဝင်စားပါသည်</span>
-              </label>
-              <label class="option-card">
-                <input type="radio" name="car_interest" value="အသင့်အတင့် စိတ်ဝင်စားပါသည်" />
-                <span>အသင့်အတင့် စိတ်ဝင်စားပါသည်</span>
-              </label>
-            </div>
+          <h4>Irrecoverable Debts Account</h4>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th colspan="2" class="dr-cr">Dr ($)</th><th colspan="2" class="dr-cr">Cr ($)</th></tr></thead>
+              <tbody>
+                <tr><td>Trade receivables</td><td class="num">2,000</td><td>SPL</td><td class="num">3,600</td></tr>
+                <tr><td>Allowance (Increase)</td><td class="num">1,600</td><td></td><td class="num"></td></tr>
+                <tr class="total-row"><td>Total</td><td class="num">3,600</td><td>Total</td><td class="num">3,600</td></tr>
+              </tbody>
+            </table>
           </div>
-
-          <div class="form-group">
-            <label class="field-label">ကားမောင်းတတ်ပါသလား?<span class="req">*</span></label>
-            <div class="option-grid-3">
-              <label class="option-card">
-                <input type="radio" name="can_drive" value="မောင်းတတ်ပါသည်" required />
-                <span>မောင်းတတ်ပါသည်</span>
-              </label>
-              <label class="option-card">
-                <input type="radio" name="can_drive" value="အခြေခံ အနည်းငယ် မောင်းတတ်ပါသည်" />
-                <span>အခြေခံ အနည်းငယ် မောင်းတတ်ပါသည်</span>
-              </label>
-              <label class="option-card">
-                <input type="radio" name="can_drive" value="မမောင်းတတ်သေးပါ" />
-                <span>မမောင်းတတ်သေးပါ</span>
-              </label>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label class="field-label" for="whyCars">ကားတွေကို ဘာကြောင့် စိတ်ဝင်စားတာလဲ?<span class="req">*</span></label>
-            <textarea id="whyCars" name="why_interested_in_cars" rows="2" placeholder="ကားများအပေါ် စိတ်ဝင်စားရသည့် အကြောင်းရင်းကို အကျဉ်းချုပ် ရေးပေးပါ..." required></textarea>
-          </div>
-
-          <div class="form-group">
-            <label class="field-label" for="whyIndustry">ကားလောက (Automotive Industry) ကို ဘာကြောင့် စိတ်ဝင်စားတာလဲ?<span class="req">*</span></label>
-            <textarea id="whyIndustry" name="why_interested_in_car_industry" rows="2" placeholder="ဥပမာ - ကားဝယ်ရောင်းလုပ်ငန်း လုပ်ကိုင်လို၍၊ ဗဟုသုတ လေ့လာလို၍..." required></textarea>
-          </div>
-
-          <div class="form-group">
-            <label class="field-label" for="offRoadOpinion">Off-Road ကားတွေအပေါ် ဘယ်လိုမြင်ပါသလဲ?<span class="req">*</span></label>
-            <textarea id="offRoadOpinion" name="off_road_opinion" rows="2" placeholder="Off-Road ကားများနှင့် ပတ်သက်ပြီး လူကြီးမင်း၏ အမြင်နှင့် စိတ်ဝင်စားမှုကို ရေးပေးပါ..." required></textarea>
-          </div>
-
-          <div class="form-group">
-            <label class="field-label">ကား Showroom မှာ ဘယ်အလုပ်အကိုင် / ကဏ္ဍကို စိတ်ဝင်စားပါသလဲ?<span class="req">*</span></label>
-            <div class="option-grid">
-              <label class="option-card">
-                <input type="checkbox" name="showroom_roles" value="Sales & Marketing (ကားအရောင်းပိုင်း)" />
-                <span>Sales & Marketing (ကားအရောင်းပိုင်း)</span>
-              </label>
-              <label class="option-card">
-                <input type="checkbox" name="showroom_roles" value="Car Inspection & Technical (ယာဉ်စစ်ဆေးရေး)" />
-                <span>Car Inspection (ယာဉ်စစ်ဆေးရေးပိုင်း)</span>
-              </label>
-              <label class="option-card">
-                <input type="checkbox" name="showroom_roles" value="Customer Service & Reception (ဝန်ဆောင်မှုပိုင်း)" />
-                <span>Customer Service (ဧည့်ကြို/ဝန်ဆောင်မှု)</span>
-              </label>
-              <label class="option-card">
-                <input type="checkbox" name="showroom_roles" value="Admin & Documentation (စာရွက်စာတမ်းပိုင်း)" />
-                <span>Admin & Documentation (စာရွက်စာတမ်း)</span>
-              </label>
-              <label class="option-card">
-                <input type="checkbox" name="showroom_roles" value="Digital Marketing & Content" />
-                <span>Digital Marketing & Content</span>
-              </label>
-              <label class="option-card">
-                <input type="checkbox" name="showroom_roles" value="အထွေထွေ ဗဟုသုတ လေ့လာလိုသူ" />
-                <span>အထွေထွေ ဗဟုသုတ လေ့လာလိုသူ</span>
-              </label>
-            </div>
+          <div class="bilingual-box">
+            <strong>SOFP Extract (Current Assets):</strong> Trade receivables $80,000 − Allowance $5,000 = <strong>Net Trade Receivables $75,000</strong>
           </div>
         </div>
+      </div>
 
-        <!-- Section 3 -->
-        <div class="section-block">
-          <div class="section-title">
-            <span class="step-num">၃</span>
-            <span>Zoom အချိန်ရွေးချယ်မှုနှင့် သိလိုသော မေးခွန်း</span>
-          </div>
-
-          <div class="form-group">
-            <label class="field-label">တက်ရောက်ရန် အဆင်ပြေမည့် Zoom အချိန်ကို ရွေးချယ်ပါ (တစ်ပတ် ၁ ရက်)<span class="req">*</span></label>
-            <div class="time-options">
-              <label class="option-card">
-                <input type="radio" name="zoom_time_slot" value="ည 7:00 PM - 8:00 PM" required />
-                <span>ည ၇:၀၀ နာရီ မှ ၈:၀၀ နာရီ အထိ (7:00 PM – 8:00 PM)</span>
-              </label>
-              <label class="option-card">
-                <input type="radio" name="zoom_time_slot" value="ည 8:00 PM - 9:00 PM" />
-                <span>ည ၈:၀၀ နာရီ မှ ၉:၀၀ နာရီ အထိ (8:00 PM – 9:00 PM)</span>
-              </label>
-              <label class="option-card">
-                <input type="radio" name="zoom_time_slot" value="နှစ်ချိန်စလုံး အဆင်ပြေပါသည်" />
-                <span>နှစ်ချိန်စလုံး အဆင်ပြေပါသည် (Both Slots Available)</span>
-              </label>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label class="field-label" for="userQuestion">ကားအရောင်းအဝယ် သို့မဟုတ် ကားလောကနှင့် ပတ်သက်ပြီး မေးချင်တဲ့ မေးခွန်းတစ်ခု ရေးပေးပါ<span class="req">*</span></label>
-            <textarea id="userQuestion" name="message" rows="3" placeholder="ဥပမာ - ကားတစ်စီး ဝယ်ယူမယ်ဆိုရင် အင်ဂျင်၊ ဘော်ဒီနဲ့ စာရွက်စာတမ်းပိုင်း ဘာတွေအဓိက စစ်ဆေးသင့်ပါသလဲ?" required></textarea>
+      <!-- Question 3 -->
+      <div class="practice-accordion">
+        <div class="practice-header" onclick="toggleAccordion(this)">
+          <span>Question (3) – 5% Allowance on Closing Receivables</span><span>▼ ကြည့်ရန်</span>
+        </div>
+        <div class="practice-body">
+          <p class="my-text">Closing Receivables = $5,000 + $2,000 − $4,000 − $120 = <strong>$2,880</strong><br/>
+            Closing Allowance (5%) = $2,880 × 5% = <strong>$144</strong><br/>
+            Increase in Allowance = $144 − $100 = <strong>$44</strong><br/>
+            Total Irrecoverable Debts Expense (SPL) = $120 + $44 = <strong>$164</strong>
+          </p>
+          <div class="bilingual-box">
+            <strong>SOFP Extract (Current Assets):</strong> Trade receivables $2,880 − Allowance (5%) $144 = <strong>Net Trade Receivables $2,736</strong>
           </div>
         </div>
-
-        <button type="submit" class="btn-submit" id="submitBtn">စာရင်းပေးသွင်းမည်</button>
-      </form>
-
-      <!-- Success Confirmation -->
-      <div class="success-box" id="successBox">
-        <div class="success-icon">✓</div>
-        <h3>စာရင်းပေးသွင်းမှု အောင်မြင်ပါသည်!</h3>
-        <p>
-          <strong>Trust Car Sale Center</strong> ၏ <strong>အရောင်းအဝယ်ဆိုင်ရာ အသိပညာများ မျှဝေခြင်း</strong> အစီအစဉ်အတွက် စာရင်းပေးသွင်းပေးသည့်အတွက် အထူးကျေးဇူးတင်ပါသည်။ Zoom Meeting Link နှင့် နေ့ရက်အသေးစိတ်ကို လူကြီးမင်း၏ <strong>Viber နံပါတ်</strong> သို့ ပေးပို့အကြောင်းကြားပေးပါမည်။
-        </p>
-        <button type="button" class="btn-secondary" id="resetFormBtn">နောက်ထပ် စာရင်းသွင်းမည်</button>
       </div>
-    </div>
-  </main>
+    </section>
 
-  <!-- Footer -->
-  <footer>
-    <div class="footer-inner">
-      <div>
-        <h4>TRUST CAR SALE CENTER (ဦးထွန်းမော် နှင့် သားများ • Since 1993)</h4>
-        <p>Corner of 57*103 Street, Chan Mya Tharsi Township, Mandalay Region.</p>
-        <p>Your Trust is our success — T (Trust) • R (Responsibility) • U (Unique) • S (Standard) • T (Teamwork)</p>
-      </div>
-      <div>
-        <p><strong>Phone:</strong> 09 400300122, 09 442700122</p>
-        <p><strong>Email:</strong> trustcarsalecenter.mdy@gmail.com</p>
-      </div>
-    </div>
-  </footer>`;
+    <!-- SECTION 4: 15 SHORT QUESTIONS -->
+    <section id="quiz" class="card">
+      <h2>Short Questions &amp; Answers (လေ့ကျင့်ရန် မေးခွန်းတို ၁၅ ခု)</h2>
+      <div id="quiz-container"></div>
+    </section>
 
-    // 5. Interactive Logic & Telegram Form Submission
-    // =========================================================================
-    // TELEGRAM BOT SETTINGS
-    // =========================================================================
-    const TELEGRAM_BOT_TOKEN = "9037984721:AAGfEqrd9Y_LAJCGNZlAiskdldVcYw_a0d0";
-    const TELEGRAM_CHAT_ID = "6467335851";
-    // =========================================================================
+    <footer>
+      ACCA Foundation (Level 2) – Irrecoverable Debts &amp; Allowance • Self-Study Guide
+    </footer>
+  </div>`;
 
-    const form = document.getElementById('registrationForm');
-    const submitBtn = document.getElementById('submitBtn');
-    const successBox = document.getElementById('successBox');
-    const phoneInput = document.getElementById('phone');
-    const viberInput = document.getElementById('viber');
-    const sameAsPhone = document.getElementById('sameAsPhone');
-
-    function escapeHtml(text) {
-      return String(text || '')
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;");
+    // 4. Interactive Logic
+    function toggleAccordion(header) {
+      header.nextElementSibling.classList.toggle("show");
     }
 
-    sameAsPhone.addEventListener('change', () => {
-      if (sameAsPhone.checked) {
-        viberInput.value = phoneInput.value;
-      }
+    const questions = [
+      { en: "1. What is an Irrecoverable Debt?", my: "Irrecoverable debt (ကြွေးဆုံး) ဆိုတာ ဘာလဲ?", ansEn: "A receivable owed by a customer that is confirmed as uncollectable and written off as an expense.", ansMy: "ဖောက်သည်ထံမှ ပြန်လည်ရရှိရန် မဖြစ်နိုင်တော့ကြောင်း သေချာသွားသဖြင့် စာရင်းမှ အပြီးတိုင်ဖျက်ထုတ်လိုက်ရသော အကြွေး ဖြစ်သည်။" },
+      { en: "2. What is the former name of Irrecoverable Debts?", my: "Irrecoverable debts ကို ယခင်က မည်သို့ခေါ်သနည်း?", ansEn: "Bad debts.", ansMy: "Bad debts ဟု ခေါ်ပါသည်။" },
+      { en: "3. What is the journal entry to write off an irrecoverable debt?", my: "ကြွေးဆုံးတစ်ခုကို Write off လုပ်ရန် Journal Entry က ဘာလဲ?", ansEn: "Dr Irrecoverable debt expense / Cr Trade receivables.", ansMy: "Dr Irrecoverable debt (Expense) / Cr Trade receivables (Asset) ဖြစ်သည်။" },
+      { en: "4. What is the difference between an Irrecoverable Debt and an Allowance for Receivables?", my: "ကြွေးဆုံးနှင့် ကြွေးဆုံးလျာထားချက် ဘာကွာသနည်း?", ansEn: "Irrecoverable debt is confirmed uncollectable and written off; Allowance is an estimate of doubtful debts still being pursued.", ansMy: "ကြွေးဆုံးသည် ပြန်မရဖို့သေချာ၍ အပြီးဖျက်ထုတ်ခြင်းဖြစ်ပြီး၊ လျာထားချက်သည် မသေချာသေးသောကြောင့် ကြိုတင်ခန့်မှန်းထားခြင်း ဖြစ်သည်။" },
+      { en: "5. What type of account is Allowance for Receivables?", my: "Allowance for Receivables သည် မည်သည့်အကောင့်အမျိုးအစား ဖြစ်သနည်း?", ansEn: "A contra-asset account (always has a Credit balance).", ansMy: "Asset တန်ဖိုးကို လျှော့ချပေးသည့် Contra-asset အကောင့် (Credit balance) ဖြစ်သည်။" },
+      { en: "6. How is Allowance for Receivables presented in the SOFP?", my: "SOFP တွင် Allowance ကို မည်သို့ ဖော်ပြသနည်း?", ansEn: "Deducted from closing Trade Receivables to show Net Trade Receivables.", ansMy: "Current Assets အောက်ရှိ Trade receivables ထဲမှ နုတ် (−) ၍ Net trade receivables ကို ပြသည်။" },
+      { en: "7. Which amount of allowance goes into the SPL?", my: "SPL ထဲသို့ မည်သည့် Allowance ပမာဏကို ထည့်ရသနည်း?", ansEn: "Only the movement (increase or decrease) between opening and closing allowance.", ansMy: "Opening နှင့် Closing allowance ၏ ကွာခြားချက် (တိုးလာငွေ သို့မဟုတ် လျော့သွားငွေ) ကိုသာ ထည့်ရသည်။" },
+      { en: "8. What is the journal entry for an increase in Allowance for Receivables?", my: "Allowance တိုးလာလျှင် မည်သို့ စာရင်းသွင်းရသနည်း?", ansEn: "Dr Irrecoverable debt expense / Cr Allowance for receivables.", ansMy: "Dr Irrecoverable debt expense / Cr Allowance for receivables ဖြစ်သည်။" },
+      { en: "9. What is the journal entry for a decrease in Allowance for Receivables?", my: "Allowance လျော့သွားလျှင် မည်သို့ စာရင်းသွင်းရသနည်း?", ansEn: "Dr Allowance for receivables / Cr Irrecoverable debt expense.", ansMy: "Dr Allowance for receivables / Cr Irrecoverable debt expense (Expense လျော့ကျခြင်း) ဖြစ်သည်။" },
+      { en: "10. Should written-off debts be included when calculating a percentage allowance?", my: "ရာခိုင်နှုန်းဖြင့် Allowance တွက်ရာတွင် Write off လုပ်ပြီးသားအကြွေးများကို ထည့်တွက်ရသလား?", ansEn: "No. Deduct write-offs first, then apply the percentage to remaining receivables.", ansMy: "မထည့်ရပါ။ Write off ကို အရင်နုတ်ပြီး ကျန်သော Receivables အပေါ်တွင်သာ % တွက်ရသည်။" },
+      { en: "11. What is an Aged Receivables Analysis?", my: "Aged Receivables Analysis ဆိုတာ ဘာလဲ?", ansEn: "A report classifying customer balances by how long they have been overdue (e.g., 0–30, 31–60, 60+ days).", ansMy: "ဖောက်သည်အကြွေးများကို ရက်သက်တမ်းအလိုက် ခွဲပြထားသော ဇယားဖြစ်ပြီး ကြွေးတောင်းရန် (Credit control) အသုံးပြုသည်။" },
+      { en: "12. If a customer owes $780 and pays $0.20 per $1, how much is written off?", my: "$780 ပေးရန်ရှိသူက $1 လျှင် $0.20 သာ ဆပ်နိုင်လျှင် မည်မျှ Write off လုပ်ရသနည်း?", ansEn: "$624 ($780 − $156 cash received).", ansMy: "ရရှိငွေ $156 ကို နုတ်လိုက်လျှင် $624 ကို Write off လုပ်ရမည်။" },
+      { en: "13. Opening allowance is $500 and closing allowance is $350. If write-offs are $400, what is the SPL expense?", my: "Opening $500, Closing $350, Write-off $400 ဖြစ်လျှင် SPL expense မည်မျှနည်း?", ansEn: "$250 ($400 write-off − $150 decrease in allowance).", ansMy: "$400 − $150 (လျော့ကျငွေ) = $250 ဖြစ်သည်။" },
+      { en: "14. Trade receivables = $80,000, Closing Allowance = $5,000. What is Net Trade Receivables?", my: "Trade receivables $80,000 နှင့် Allowance $5,000 ဖြစ်လျှင် Net Trade Receivables မည်မျှနည်း?", ansEn: "$75,000.", ansMy: "$80,000 − $5,000 = $75,000 ဖြစ်သည်။" },
+      { en: "15. Give two common reasons why a customer debt becomes irrecoverable.", my: "အကြွေးတစ်ခု ကြွေးဆုံးဖြစ်ရသည့် အကြောင်းရင်း (၂) ခုကို ပြောပါ။", ansEn: "Customer bankruptcy, financial difficulties, or fraudulent intentions.", ansMy: "ဖောက်သည် ဒေဝါလီခံခြင်း၊ ငွေကြေးအခက်အခဲဖြစ်ခြင်း (သို့မဟုတ်) လိမ်လည်လိုသော ရည်ရွယ်ချက်ရှိခြင်း တို့ ဖြစ်သည်။" }
+    ];
+
+    const container = document.getElementById("quiz-container");
+    questions.forEach((q, idx) => {
+      const div = document.createElement("div");
+      div.className = "quiz-item";
+      div.innerHTML = `
+        <div class="quiz-q">${q.en}</div>
+        <div class="quiz-q-my">${q.my}</div>
+        <button class="btn-toggle" onclick="toggleAnswer(${idx})">အဖြေနှင့် ရှင်းလင်းချက် ကြည့်ရန် (Show Answer)</button>
+        <div class="answer-panel" id="ans-${idx}">
+          <div class="en-text">${q.ansEn}</div>
+          <div class="my-text">${q.ansMy}</div>
+        </div>
+      `;
+      container.appendChild(div);
     });
 
-    phoneInput.addEventListener('input', () => {
-      if (sameAsPhone.checked) {
-        viberInput.value = phoneInput.value;
-      }
-    });
+    function toggleAnswer(idx) {
+      document.getElementById(`ans-${idx}`).classList.toggle("show");
+    }
 
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-
-      const checkedRoles = Array.from(
-        form.querySelectorAll('input[name="showroom_roles"]:checked')
-      ).map(el => el.value);
-
-      if (checkedRoles.length === 0) {
-        alert('ကျေးဇူးပြု၍ ကား Showroom မှာ စိတ်ဝင်စားသည့် အလုပ်အကိုင် အနည်းဆုံး တစ်ခု ရွေးချယ်ပေးပါ။');
-        return;
-      }
-
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'စာရင်းပေးသွင်းနေပါသည်...';
-
-      const record = {
-        timestamp: new Date().toLocaleString('en-GB'),
-        name: document.getElementById('fullName').value.trim(),
-        age: document.getElementById('age').value.trim(),
-        address: document.getElementById('address').value.trim(),
-        phone: phoneInput.value.trim(),
-        viber: viberInput.value.trim(),
-        interestLevel: form.querySelector('input[name="car_interest"]:checked')?.value || '',
-        canDrive: form.querySelector('input[name="can_drive"]:checked')?.value || '',
-        whyCars: document.getElementById('whyCars').value.trim(),
-        whyIndustry: document.getElementById('whyIndustry').value.trim(),
-        offRoadOpinion: document.getElementById('offRoadOpinion').value.trim(),
-        roles: checkedRoles.join(', '),
-        zoomSlot: form.querySelector('input[name="zoom_time_slot"]:checked')?.value || '',
-        question: document.getElementById('userQuestion').value.trim()
-      };
-
-      const telegramMessage = [
-        "🚗 <b>အရောင်းအဝယ်ဆိုင်ရာ အသိပညာများ မျှဝေခြင်း — NEW REGISTRATION</b>",
-        "<b>TRUST CAR SALE CENTER</b>",
-        "━━━━━━━━━━━━━━━━━━━━",
-        `👤 <b>အမည်:</b> ${escapeHtml(record.name)}`,
-        `🎂 <b>အသက်:</b> ${escapeHtml(record.age)} နှစ်`,
-        `📍 <b>လိပ်စာ:</b> ${escapeHtml(record.address)}`,
-        `📞 <b>ဖုန်းနံပါတ်:</b> ${escapeHtml(record.phone)}`,
-        `💬 <b>Viber နံပါတ်:</b> ${escapeHtml(record.viber)}`,
-        `🚙 <b>ကားစိတ်ဝင်စားမှု:</b> ${escapeHtml(record.interestLevel)}`,
-        `🚘 <b>ကားမောင်းတတ်/မတတ်:</b> ${escapeHtml(record.canDrive)}`,
-        `💡 <b>ကားကို ဘာကြောင့်စိတ်ဝင်စားလဲ:</b> ${escapeHtml(record.whyCars)}`,
-        `🏢 <b>ကားလောကကို ဘာကြောင့်စိတ်ဝင်စားလဲ:</b> ${escapeHtml(record.whyIndustry)}`,
-        `🏔️ <b>Off-Road ကားအပေါ် အမြင်:</b> ${escapeHtml(record.offRoadOpinion)}`,
-        `💼 <b>Showroom ကဏ္ဍ:</b> ${escapeHtml(record.roles)}`,
-        `⏰ <b>Zoom အချိန်:</b> ${escapeHtml(record.zoomSlot)}`,
-        `❓ <b>မေးခွန်း:</b> ${escapeHtml(record.question)}`,
-        `🕒 <b>စာရင်းသွင်းချိန်:</b> ${escapeHtml(record.timestamp)}`
-      ].join("\n");
-
-      try {
-        const response = await fetch(
-          `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`,
-          {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({
-              chat_id: TELEGRAM_CHAT_ID,
-              text: telegramMessage,
-              parse_mode: "HTML"
-            })
-          }
-        );
-
-        const result = await response.json();
-
-        if (result.ok) {
-          form.reset();
-          form.style.display = 'none';
-          successBox.style.display = 'block';
-        } else {
-          alert("စာရင်းပေးသွင်းရာတွင် အမှားရှိနေပါသည်: " + (result.description || "Bot Token / Chat ID စစ်ဆေးပါ။"));
-        }
-      } catch (err) {
-        alert('ကွန်ရက်ချိတ်ဆက်မှု အခက်အခဲ ဖြစ်ပေါ်နေပါသည်။ ထပ်မံကြိုးစားကြည့်ပါ။');
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.textContent = 'စာရင်းပေးသွင်းမည်';
-      }
-    });
-
-    document.getElementById('resetFormBtn').addEventListener('click', () => {
-      form.reset();
-      successBox.style.display = 'none';
-      form.style.display = 'block';
-    });
+    // Expose functions used by inline onclick handlers to global window scope
+    window.toggleAccordion = toggleAccordion;
+    window.toggleAnswer = toggleAnswer;
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initTrustCarSaleCenter);
+    document.addEventListener('DOMContentLoaded', initAccaIrrecoverableDebts);
   } else {
-    initTrustCarSaleCenter();
+    initAccaIrrecoverableDebts();
   }
 })();
