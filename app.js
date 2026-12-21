@@ -1,8 +1,8 @@
 // ==========================================
 // 1. SUPABASE CONFIGURATION
 // ==========================================
-const SUPABASE_URL = "YOUR_SUPABASE_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://zdvacujccwddtbjxsipe.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_VNmHpiXVgOjS0Q-_lr5T7w_zNedPI5U";
 const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 // Fixed Admin Credentials
