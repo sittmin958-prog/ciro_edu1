@@ -13,7 +13,7 @@ const CIRO_BOOKS = [
         title: "Chapter 2: Double-Entry Bookkeeping",
         file: "data/acca/chapter-2.js"
       }
-      // To add Chapter 3 later, upload data/acca/chapter-3.js and add one line here:
+      // To add Chapter 3, upload data/acca/chapter-3.js and add:
       // { id: "acca-ch3", title: "Chapter 3: Title", file: "data/acca/chapter-3.js" }
     ]
   }

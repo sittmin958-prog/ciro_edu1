@@ -4,10 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ciro-Edu | Learn with Teacher Ciro</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='45' fill='%2300c4cc'/><text x='50' y='67' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>C</text></svg>" />
   <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <!-- Header -->
   <header class="navbar">
     <div class="brand">
       <span class="logo-dot"></span>
@@ -41,15 +43,22 @@
 
     <!-- ADMIN PANEL -->
     <section id="adminPanel" class="hidden">
-      <div class="panel-header">
-        <h2>Admin Panel — Teacher Ciro</h2>
-        <p>Generate student passwords with Gmail and track all exercise results across devices.</p>
+      <div class="panel-header flex-between">
+        <div>
+          <h2>Admin Panel — Teacher Ciro</h2>
+          <p>Generate student passwords with Gmail and track all exercise results across devices.</p>
+        </div>
+        <button onclick="renderAdminTables()" class="btn btn-outline">🔄 Refresh Data</button>
       </div>
 
+      <!-- Setup Warning Banner (shows only if Supabase fails) -->
+      <div id="supabaseWarning" class="warning-box hidden"></div>
+
       <div class="grid-2">
+        <!-- Password Generator -->
         <div class="card">
           <h3>🔑 Generate Student Password</h3>
-          <form id="createStudentForm">
+          <form id="createStudentForm" style="margin-top:12px;">
             <div class="form-group">
               <label for="studentName">Student Name</label>
               <input type="text" id="studentName" placeholder="e.g., Su Su" required />
@@ -58,18 +67,23 @@
               <label for="studentEmail">Student Gmail</label>
               <input type="email" id="studentEmail" placeholder="student@gmail.com" required />
             </div>
-            <button type="submit" class="btn btn-primary">Generate Password & Save</button>
+            <button type="submit" class="btn btn-primary full-width">Generate Password & Save</button>
           </form>
 
           <div id="generatedResult" class="generated-box hidden">
+            <p><strong>Name:</strong> <span id="genName"></span></p>
             <p><strong>Gmail:</strong> <span id="genEmail"></span></p>
-            <p><strong>Generated Password:</strong> <code id="genPass"></code></p>
-            <button onclick="copyCredentials()" class="btn btn-small">Copy to Share</button>
+            <p><strong>Password:</strong> <code id="genPass"></code></p>
+            <button onclick="copyCredentials()" class="btn btn-small">📋 Copy to Share</button>
           </div>
         </div>
 
+        <!-- Registered Students -->
         <div class="card">
-          <h3>👩‍🎓 Student Accounts</h3>
+          <div class="flex-between" style="margin-bottom:10px;">
+            <h3>👩‍🎓 Student Accounts</h3>
+            <input type="text" id="searchStudent" class="search-input" placeholder="Search Gmail or name..." oninput="filterStudents()" />
+          </div>
           <div class="table-wrap">
             <table>
               <thead>
@@ -86,8 +100,12 @@
         </div>
       </div>
 
+      <!-- Student Results -->
       <div class="card mt-20">
-        <h3>📊 Student Exercise Results</h3>
+        <div class="flex-between" style="margin-bottom:10px;">
+          <h3>📊 Student Exercise Results</h3>
+          <input type="text" id="searchResult" class="search-input" placeholder="Filter by Gmail or chapter..." oninput="filterResults()" />
+        </div>
         <div class="table-wrap">
           <table>
             <thead>
@@ -109,12 +127,12 @@
     <section id="studentPanel" class="hidden">
       <div class="panel-header">
         <h2>Student Learning Hub</h2>
-        <p>Select a book and chapter to read explanations, explore Q&A, and complete exercises.</p>
+        <p>Select a book and chapter on the left to read explanations, explore Q&amp;A, and complete exercises.</p>
       </div>
 
       <div class="grid-sidebar">
         <aside class="card sidebar">
-          <h3>📚 Books & Chapters</h3>
+          <h3>📚 Books &amp; Chapters</h3>
           <div id="bookList"></div>
         </aside>
 
