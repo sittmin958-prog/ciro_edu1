@@ -1,18 +1,35 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ACCA Level 2 (FA1) – Double-Entry Bookkeeping | နှစ်ထပ်စာရင်းသွင်းစနစ်</title>
-  <!-- Google Fonts: Inter for English, Noto Sans Myanmar for crisp Burmese script -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-  <style>
-    /* =========================================
+/**
+ * ACCA Level 2 (FA1) – Double-Entry Bookkeeping (Bilingual Interactive Study Guide)
+ * Converted from acca_level_2_double_entry_bookkeeping.html to a standalone .js file.
+ *
+ * Usage in any HTML page:
+ *   <script src="acca_level_2_double_entry_bookkeeping.js"></script>
+ */
+(function () {
+  function initAccaDoubleEntry() {
+    // 1. Set Document Title
+    document.title = 'ACCA Level 2 (FA1) – Double-Entry Bookkeeping | နှစ်ထပ်စာရင်းသွင်းစနစ်';
+
+    // 2. Inject Google Fonts (Inter & Noto Sans Myanmar)
+    const preconnect1 = document.createElement('link');
+    preconnect1.rel = 'preconnect';
+    preconnect1.href = 'https://fonts.googleapis.com';
+    document.head.appendChild(preconnect1);
+
+    const preconnect2 = document.createElement('link');
+    preconnect2.rel = 'preconnect';
+    preconnect2.href = 'https://fonts.gstatic.com';
+    preconnect2.crossOrigin = 'anonymous';
+    document.head.appendChild(preconnect2);
+
+    const fontLink = document.createElement('link');
+    fontLink.rel = 'stylesheet';
+    fontLink.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap';
+    document.head.appendChild(fontLink);
+
+    // 3. Inject CSS Styles
+    const styleEl = document.createElement('style');
+    styleEl.textContent = `/* =========================================
        DESIGN TOKENS & RESET
        ========================================= */
     :root {
@@ -713,11 +730,11 @@
       .q-grid {
         grid-template-columns: 1fr;
       }
-    }
-  </style>
-</head>
-<body>
-  <!-- ================= HEADER / HERO ================= -->
+    }`;
+    document.head.appendChild(styleEl);
+
+    // 4. Inject HTML Content
+    document.body.innerHTML = `<!-- ================= HEADER / HERO ================= -->
   <header class="hero">
     <div class="hero-inner">
       <div class="badge">ACCA Foundation Level 2 (FA1)</div>
@@ -1265,10 +1282,9 @@
   <footer>
     <strong>ACCA Foundation Level 2 (FA1) – Double-Entry Bookkeeping</strong> &bull; Interactive Bilingual Study Guide<br />
     <span class="mm">မြန်မာကျောင်းသားများ ACCA စာမေးပွဲအတွက် လွယ်ကူစွာ နားလည်လေ့လာနိုင်ရန် ဖန်တီးထားပါသည်။</span>
-  </footer>
+  </footer>`;
 
-  <!-- ================= JAVASCRIPT ================= -->
-  <script>
+    // 5. Interactive Logic
     // =========================================
     // 1. TAB NAVIGATION
     // =========================================
@@ -1566,6 +1582,20 @@
         }
       });
     }
-  </script>
-</body>
-</html>
+
+    // Expose functions used by inline onclick handlers to global window scope
+    window.toggleAccordion = toggleAccordion;
+    window.toggleSection = toggleSection;
+    window.toggleSingleAct4 = toggleSingleAct4;
+    window.revealAllActivity4 = revealAllActivity4;
+    window.checkActivity4 = checkActivity4;
+    window.toggleQuestionAns = toggleQuestionAns;
+    window.toggleAllQuestions = toggleAllQuestions;
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initAccaDoubleEntry);
+  } else {
+    initAccaDoubleEntry();
+  }
+})();
